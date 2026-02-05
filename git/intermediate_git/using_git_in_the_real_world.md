@@ -30,7 +30,13 @@ graph TD;
     D -->|Create Pull Request to Upstream| E[Pull Request on GitHub];
     E -->|Maintainers Merge PR to Upstream| A[Upstream Repository: TheOdinProject/curriculum];
 
+
 </pre>
+
+Upstream Repository: TheOdinProject/curriculum
+git checkout your_branch_name
+Create Pull Request to Upstream
+
 
 ### Assignment
 
